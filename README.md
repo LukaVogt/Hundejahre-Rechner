@@ -2,6 +2,9 @@
 
 Meine zweite Android-App! Dieses Projekt baut auf den Grundlagen auf und verarbeitet echte Benutzereingaben.
 
+Direkt zum Code:
+👉 https://github.com/LukaVogt/Hundejahre-Rechner/blob/master/app/src/main/java/com/luka/hundejahre_rechner/MainActivity.kt
+
 ## 🚀 Was das Projekt kann:
 * **Eingabe:** Der Nutzer kann das Alter seines Hundes über ein Textfeld eingeben.
 * **Berechnung:** Rechnet die Hundejahre mithilfe einer mathematischen Formel in Menschenjahre um.
