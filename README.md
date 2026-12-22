@@ -1,16 +1,24 @@
-# Hundejahres-Rechner
+# Hundejahre-Rechner
 
-Meine zweite Android-App! Dieses Projekt baut auf den Grundlagen auf und verarbeitet echte Benutzereingaben.
+Mein zweites Projekt in Android Studio. Dabei habe ich erste Grundlagen von Kotlin und Jetpack Compose gelernt.
 
-Direkt zum Code:
-👉 https://github.com/LukaVogt/Hundejahre-Rechner/blob/master/app/src/main/java/com/luka/hundejahre_rechner/MainActivity.kt
+## Was die App kann
 
-## 🚀 Was das Projekt kann:
-* **Eingabe:** Der Nutzer kann das Alter seines Hundes über ein Textfeld eingeben.
-* **Berechnung:** Rechnet die Hundejahre mithilfe einer mathematischen Formel in Menschenjahre um.
-* **Absturzsicher:** Nutzt clevere Typ-Konvertierung, damit die App bei ungültigen Eingaben nicht crasht.
+- Das Alter eines Hundes eingeben
+- Mit dem Button „Berechnen“ ein Ergebnis in Menschenjahren anzeigen
 
-## 🧠 Gelerntes & Konzepte:
-* **Layout-Strukturen:** Nutzung von `Column` und `Spacer` für ein sauberes, untereinander angeordnetes Design.
-* **User Input:** Integration von `TextField`, um Daten vom Benutzer abzufangen.
-* **Sicherer Code:** Verwendung von `.toIntOrNull()` und dem Elvis-Operator (`?:`), um fehlerhafte Eingaben abzufangen (Defensive Programming).
+Die App rechnet aktuell mit der Formel `Hundejahre × 5 + 14`. Wenn die Eingabe keine ganze Zahl ist, wird sie als `0` behandelt und das Ergebnis ist `14`.
+
+## Was ich dabei geübt habe
+
+- Eine Oberfläche mit `Column`, `Spacer`, `TextField`, `Button` und `Text` aufbauen
+- Eingabe und Ergebnis mit `remember` und `mutableStateOf` speichern
+- Text in eine Zahl umwandeln und mit dem Ergebnis weiterrechnen
+
+## Technologien
+
+- Kotlin
+- Jetpack Compose
+- Android Studio
+
+[Zum Einstiegspunkt im Code](https://github.com/LukaVogt/Hundejahre-Rechner/blob/master/app/src/main/java/com/luka/hundejahre_rechner/MainActivity.kt)
